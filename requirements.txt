@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+spacy
+pdfminer.six
+python-docx
+docx2txt
+fuzzywuzzy
+python-Levenshtein
+fastapi[standard]
+python-multipart
+langextract

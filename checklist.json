@@ -1,0 +1,70 @@
+{
+  "skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Machine Learning",
+    "Data Analysis",
+    "Manual Testing",
+    "Automation Testing"
+  ],
+  "education": [
+    "Bachelor of Engineering",
+    "Bachelor of Technology",
+    "Master of Computer Applications",
+    "Bachelor of Science",
+    "Master of Science"
+  ],
+  "experience": [
+    "1 year",
+    "2 years",
+    "3 years",
+    "5 years",
+    "10 years"
+  ],
+  "job_title": [
+    "Software Engineer",
+    "QA Analyst",
+    "Test Analyst",
+    "Data Analyst",
+    "Developer"
+  ],
+  "college_name": [
+    "IIT",
+    "NIT",
+    "BITS",
+    "Osmania University",
+    "Manipal University"
+  ],
+  "companies_worked_at": [
+    "Oracle",
+    "Microsoft",
+    "Infosys",
+    "TCS",
+    "Tech Mahindra"
+  ],
+  "designation": [
+    "Software Engineer",
+    "QA Analyst",
+    "Test Analyst",
+    "Data Analyst",
+    "Developer"
+  ],
+  "location": [
+    "Bengaluru, Karnataka",
+    "Hyderabad, Telangana",
+    "Pune, Maharashtra",
+    "Chennai, Tamil Nadu",
+    "Mumbai, Maharashtra"
+  ],
+  "years_of_experience": [
+    "1 year",
+    "2 years",
+    "3 years",
+    "5 years",
+    "10 years"
+  ]
+}
